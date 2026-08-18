@@ -1,8 +1,10 @@
-idade = int(input('Digite a sau idade: '))
+idade = int(input("Digite sua idade: "))
 
-if (idade >= 60):
-    print('Você é idoso')
-elif (idade >= 18):
-    print('Você é adulto')
+if idade <= 12:
+    print("Criança")
+elif idade <= 17:
+    print("Adolescente")
+elif idade <= 59:
+    print("Adulto")
 else:
-    print('Você é criança')
+    print("Idoso")
